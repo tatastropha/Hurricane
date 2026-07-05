@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mouare — Smart Tech Lifecycle Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 12h4l2-7 4 14 2-7h4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">mouare</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#community">Community</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="btn btn-ghost header-login">Log in</a>
+      <a href="#register" class="btn btn-primary btn-small">Register your first device</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#features">Features</a>
+    <a href="#marketplace">Marketplace</a>
+    <a href="#community">Community</a>
+    <a href="#support">Support</a>
+    <div class="mobile-nav-actions">
+      <a href="#" class="btn btn-ghost">Log in</a>
+      <a href="#register" class="btn btn-primary">Register your first device</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>DEVICE DIAGNOSTICS · LIVE</p>
+        <h1>Manage every device. Maximize every upgrade. Never miss critical maintenance.</h1>
+        <p class="hero-sub">Register your laptops, desktops, consoles, phones, and peripherals to get maintenance reminders, warranty tracking, upgrade recommendations, compatible accessories, and repair guides from other owners — in one dashboard.</p>
+        <div class="hero-cta-row">
+          <a href="#register" class="btn btn-primary">Get started free</a>
+          <button class="btn btn-outline" id="watchDemoBtn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            Watch how it works
+          </button>
+        </div>
+        <p class="hero-microcopy">No credit card. Takes about 90 seconds to register your first device.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="false">
+        <div class="scan-card" id="scanCard">
+          <div class="scan-line" aria-hidden="true"></div>
+          <div class="scan-card-head">
+            <span class="device-glyph">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
+            </span>
+            <div>
+              <p class="device-name">MacBook Pro 14&Prime;</p>
+              <p class="device-tag">Registered 214 days ago</p>
+            </div>
+            <span class="live-pill">SCANNING</span>
+          </div>
+
+          <div class="gauge-row">
+            <div class="gauge-wrap">
+              <svg viewBox="0 0 120 120" class="gauge-svg">
+                <circle cx="60" cy="60" r="50" class="gauge-track"/>
+                <circle cx="60" cy="60" r="50" class="gauge-value" id="gaugeCircle"/>
+              </svg>
+              <div class="gauge-label">
+                <span class="gauge-number" id="gaugeNumber">0</span><span class="gauge-percent">%</span>
+                <span class="gauge-caption">Health score</span>
+              </div>
+            </div>
+
+            <ul class="readout-list">
+              <li>
+                <span class="readout-label">Thermal paste</span>
+                <span class="readout-value warn">Replace in 18 days</span>
+              </li>
+              <li>
+                <span class="readout-label">Warranty</span>
+                <span class="readout-value ok">215 days remaining</span>
+              </li>
+              <li>
+                <span class="readout-label">Suggested upgrade</span>
+                <span class="readout-value">RTX 5070 dock</span>
+              </li>
+              <li>
+                <span class="readout-label">Accessories</span>
+                <span class="readout-value ok">Dock compatible</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="floating-chip chip-battery">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="8" width="18" height="8" rx="1.5"/><line x1="22" y1="10.5" x2="22" y2="13.5"/></svg>
+          Battery cycles: 312
+        </div>
+        <div class="floating-chip chip-storage">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/></svg>
+          Storage: 68% used
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CORE FEATURES ============ -->
+  <section class="features" id="features">
+    <div class="section-head">
+      <p class="eyebrow eyebrow-dark"><span class="dot" aria-hidden="true"></span>CORE MODULES</p>
+      <h2>Everything you need to manage your tech ecosystem</h2>
+      <p class="section-sub">From maintenance reminders to upgrades and responsible recycling — manage the complete lifecycle of every device you own.</p>
+    </div>
+
+    <div class="feature-grid">
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h4l2-7 4 14 2-7h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="status-tag status-ok">STATUS: MONITORED</span>
+        </div>
+        <h3>Smart monitoring &amp; maintenance alerts</h3>
+        <p>Track maintenance schedules for every registered device before small issues become expensive ones.</p>
+        <ul>
+          <li>Cleaning reminders</li>
+          <li>Thermal paste replacement</li>
+          <li>Battery health tracking</li>
+          <li>Storage monitoring</li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg>
+          </span>
+          <span class="status-tag status-ok">STATUS: PROTECTED</span>
+        </div>
+        <h3>Warranty &amp; service intelligence</h3>
+        <p>Never lose track of a warranty again, and know exactly who's authorized to fix what you own.</p>
+        <ul>
+          <li>Warranty expiration tracking</li>
+          <li>Authorized service center matches</li>
+          <li>Renewal reminders</li>
+          <li>Repair history timeline</li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2c3 3 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 2-7 5-10z"/><path d="M9 16l-2 5M15 16l2 5"/></svg>
+          </span>
+          <span class="status-tag status-amber">STATUS: OPTIMIZED</span>
+        </div>
+        <h3>Smart upgrade recommendations</h3>
+        <p>Know exactly when upgrading makes sense, based on your device's real performance data.</p>
+        <ul>
+          <li>Hardware lifecycle analysis</li>
+          <li>Performance benchmarking</li>
+          <li>Side-by-side comparisons</li>
+          <li>Upgrade value scoring</li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="17" r="3"/><path d="M10.5 9.5L14.5 14.5"/></svg>
+          </span>
+          <span class="status-tag status-ok">STATUS: SHARED</span>
+        </div>
+        <h3>Community hub &amp; DIY repair guides</h3>
+        <p>Learn from owners who've already fixed the exact problem you're looking at.</p>
+        <ul>
+          <li>User-written tutorials</li>
+          <li>Hardware reviews</li>
+          <li>Maintenance walkthroughs</li>
+          <li>Community Q&amp;A</li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="9" width="16" height="10" rx="1.5"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+          </span>
+          <span class="status-tag status-ok">STATUS: COMPATIBLE</span>
+        </div>
+        <h3>Compatible accessories</h3>
+        <p>See accessories that are actually verified to work with the devices you've registered.</p>
+        <ul>
+          <li>Chargers &amp; docks</li>
+          <li>RAM &amp; SSD upgrades</li>
+          <li>Cooling accessories</li>
+          <li>Certified compatibility checks</li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5" stroke-linecap="round"/><path d="M18 3v4h-4M6 21v-4h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="status-tag status-amber">STATUS: RECOVERED</span>
+        </div>
+        <h3>Eco-friendly marketplace</h3>
+        <p>Give aging hardware a second life instead of a landfill, and recover some value along the way.</p>
+        <ul>
+          <li>Device trade-in</li>
+          <li>Donation listings</li>
+          <li>Parts marketplace</li>
+          <li>Recycling partners</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PLATFORM PREVIEW ============ -->
+  <section class="preview" id="marketplace">
+    <div class="section-head section-head-left">
+      <p class="eyebrow eyebrow-dark"><span class="dot" aria-hidden="true"></span>INSIDE THE DASHBOARD</p>
+      <h2>A look at what's waiting after you sign up</h2>
+    </div>
+
+    <div class="carousel-wrap">
+      <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous preview">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+
+      <div class="carousel-track" id="carouselTrack">
+        <div class="preview-card">
+          <span class="preview-label">Device Dashboard</span>
+          <div class="preview-mock preview-mock-dash">
+            <div class="mock-row"><span>MacBook Pro 14&Prime;</span><span class="mock-bar mock-bar-ok"></span></div>
+            <div class="mock-row"><span>Steam Deck</span><span class="mock-bar mock-bar-amber"></span></div>
+            <div class="mock-row"><span>iPhone 15</span><span class="mock-bar mock-bar-ok"></span></div>
+          </div>
+        </div>
+        <div class="preview-card">
+          <span class="preview-label">Maintenance Timeline</span>
+          <div class="preview-mock preview-mock-timeline">
+            <div class="mock-tl-item"><span class="mock-tl-dot"></span>Clean intake fans — 4 days</div>
+            <div class="mock-tl-item"><span class="mock-tl-dot amber"></span>Replace thermal paste — 18 days</div>
+            <div class="mock-tl-item"><span class="mock-tl-dot"></span>Battery calibration — 40 days</div>
+          </div>
+        </div>
+        <div class="preview-card">
+          <span class="preview-label">Warranty Calendar</span>
+          <div class="preview-mock preview-mock-warranty">
+            <div class="mock-cal-num">215</div>
+            <div class="mock-cal-label">days of AppleCare remaining</div>
+          </div>
+        </div>
+        <div class="preview-card">
+          <span class="preview-label">Upgrade Comparison</span>
+          <div class="preview-mock preview-mock-compare">
+            <div class="mock-compare-col"><span>Current</span><strong>RTX 4060</strong></div>
+            <div class="mock-compare-vs">vs</div>
+            <div class="mock-compare-col"><span>Suggested</span><strong>RTX 5070</strong></div>
+          </div>
+        </div>
+        <div class="preview-card">
+          <span class="preview-label">Marketplace Listing</span>
+          <div class="preview-mock preview-mock-market">
+            <div class="mock-market-tag">TRADE-IN</div>
+            <div class="mock-market-title">iPad Air (4th gen)</div>
+            <div class="mock-market-value">Est. value: $180–$220</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next preview">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ TRUST INDICATORS ============ -->
+  <section class="trust" id="support">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l8 3v6c0 4.9-3.4 8.4-8 11-4.6-2.6-8-6.1-8-11V5l8-3z"/></svg>
+        <span>Secure account management</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+        <span>Automated warranty tracking</span>
+      </div>
+      <div class="trust-item" id="community">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19h16M4 19V9l6-4 6 4v10M9 19v-6h4v6"/></svg>
+        <span>Community-driven knowledge base</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l8 3v6c0 4.9-3.4 8.4-8 11-4.6-2.6-8-6.1-8-11V5l8-3z"/><path d="M12 8v5"/></svg>
+        <span>Verified service partners</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <span>Privacy-focused architecture</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter" id="register">
+    <div class="newsletter-inner">
+      <div>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>WEEKLY TECH TIPS</p>
+        <h2>Stay ahead of your technology</h2>
+        <p class="section-sub section-sub-light">Weekly hidden features, optimization tips, and maintenance reminders tailored to the devices you register.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="newsletterEmail" class="sr-only">Email address</label>
+        <input type="email" id="newsletterEmail" placeholder="Email address" required autocomplete="email">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" lang="ka">
+    <div class="contact-inner">
+      <div class="contact-intro">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>კონტაქტი</p>
+        <h2>დაგვიკავშირდით</h2>
+        <p class="section-sub">შეავსეთ ფორმა და ჩვენი გუნდი მალე დაგიკავშირდებათ.</p>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="contact-row">
+          <div class="field">
+            <label for="firstName">სახელი</label>
+            <input type="text" id="firstName" name="firstName" placeholder="სახელი" required autocomplete="given-name">
+          </div>
+          <div class="field">
+            <label for="lastName">გვარი</label>
+            <input type="text" id="lastName" name="lastName" placeholder="გვარი" required autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="field">
+            <label for="phone">ტელეფონის ნომერი</label>
+            <input type="tel" id="phone" name="phone" placeholder="+995 5__ __ __ __" required autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="contactEmail">იმეილი</label>
+            <input type="email" id="contactEmail" name="email" placeholder="example@mail.com" required autocomplete="email">
+          </div>
+        </div>
+
+        <div class="field field-full">
+          <label for="helpMessage">რით შეგვიძლია დაგეხმაროთ?</label>
+          <textarea id="helpMessage" name="helpMessage" rows="4" placeholder="აღწერეთ თქვენი საკითხი..." required></textarea>
+        </div>
+
+        <div class="contact-submit-row">
+          <button type="submit" class="btn btn-primary">გაგზავნა</button>
+          <p class="contact-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-about">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h4l2-7 4 14 2-7h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-name">mouare</span>
+      </a>
+      <p>We believe every device deserves a longer, smarter lifecycle. mouare helps you maintain, upgrade, repair, and responsibly retire your technology — reducing waste and making ownership more rewarding.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <a href="#features">Features</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#community">Community</a>
+      <a href="#">Pricing</a>
+      <a href="#">Dashboard</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="#">Help center</a>
+      <a href="#">Device registration guide</a>
+      <a href="#">Maintenance tips</a>
+      <a href="#">Repair guides</a>
+      <a href="#">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms of service</a>
+      <a href="#">Cookie policy</a>
+      <a href="#">Data security</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#contact">Contact</a>
+      <a href="#">Careers</a>
+      <a href="#">About</a>
+      <a href="#">Press</a>
+      <a href="#">Partners</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 mouare Technologies. Built for people who care about their technology.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="X">X</a>
+      <a href="#" aria-label="Discord">Dc</a>
+      <a href="#" aria-label="YouTube">Yt</a>
+      <a href="#" aria-label="GitHub">Gh</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ DEMO MODAL ============ -->
+<div class="modal-overlay" id="demoModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <span class="live-pill">PREVIEW</span>
+    <h3 id="modalTitle">How mouare works</h3>
+    <p>A 90-second walkthrough: register a device, see its first health scan, and get your first maintenance reminder — this is where the product demo video would sit.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
